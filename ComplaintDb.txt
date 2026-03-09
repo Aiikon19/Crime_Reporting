@@ -1,0 +1,16 @@
+﻿dbo.aspnet_Applications
+dbo.aspnet_Membership
+dbo.aspnet_Paths
+dbo.aspnet_PersonalizationAllUsers
+dbo.aspnet_PersonalizationPerUser
+dbo.aspnet_Profile
+dbo.aspnet_Roles
+dbo.aspnet_SchemaVersions
+dbo.aspnet_Users
+dbo.aspnet_UsersInRoles
+dbo.aspnet_WebEvent_Events
+dbo.CaseFiles
+dbo.Complaints
+dbo.Dockets
+dbo.EvidenceRecords
+dbo.Users

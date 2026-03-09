@@ -1,0 +1,31 @@
+﻿/* Horizontal layout */
+.horizontal-layout .role-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 1rem;
+}
+
+.horizontal-layout .horizontal-fields {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 1rem;
+}
+
+    .horizontal-layout .horizontal-fields .field {
+        flex: 1;
+    }
+
+.horizontal-layout .action-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 1rem;
+}
+
+.login-container.horizontal-layout input,
+.login-container.horizontal-layout textarea,
+.login-container.horizontal-layout select {
+    width: 100%; /* full width within each horizontal field */
+}

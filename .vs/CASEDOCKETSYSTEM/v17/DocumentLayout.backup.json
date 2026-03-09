@@ -1,0 +1,1122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|c:\\users\\cc\\documents\\crime reporting \u0026 docket management\\casedocketsystem\\casedocketsystem\\chargeofficerdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\chargeofficerdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\chargeofficerdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\chargeofficerdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\createcasefile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\createcasefile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\createcasefile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\createcasefile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\ebjqdudr..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\complainantdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\complainantdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\pmjlzh0l..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\captaindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\captaindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\jnsw2u5b..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\i15ll3lq..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\gmljwh2o..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\co4njylc..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\complainantdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\complainantdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\chargeofficerdashboard.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\chargeofficerdashboard.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\captaindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\captaindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\24ywnyr5..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\rt3vwkur..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\zqwwitdp..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\docketentry.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\docketentry.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\viewdocket.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\viewdocket.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\viewdocket.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\viewdocket.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\knmgkttr..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\ptohj5pu..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\nrrl3js0..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\qe2owe4w..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\eoangcnr..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\docketentry.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\docketentry.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\lrblwcdc..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\viewcasefile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\viewcasefile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\1ohmyzvx..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\x4owcqt5..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\tkyt53q1..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\crld05yy..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\gcfqegyn..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\mz4jbxej..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\bfgpwtvp..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\b3iqprwz..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\k4dnwvtt..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\z0mwoicu..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ComplaintDB/True/SqlTable/dbo.aspnet_Roles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ComplaintDB/True/SqlTable/dbo.CaseFiles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints(3).data.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints(2).data.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints.data.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\accused.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\accused.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\accused.ascx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\accused.ascx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\viewcomplaint.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\viewcomplaint.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\viewcomplaint.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\viewcomplaint.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\viewcomplaint.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\viewcomplaint.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\complainantdashboard.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\complainantdashboard.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\yypjtpuu..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\registercaptain.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\registercaptain.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\viewdockets.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\viewdockets.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\registerchargeofficer.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\registerchargeofficer.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\Downloads\\ChargeOfficerDashboard 1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\content\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\content\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\login.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\login.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\registercomplainant.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\registercomplainant.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\registercomplainant.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\registercomplainant.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\registerchargeofficer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\registerchargeofficer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\registercaptain.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\registercaptain.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\sz23hjrp..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\efogbe5q..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\casedocketsystem\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{895248FA-0650-43B4-9044-313D4BB6D832}|CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM.csproj|solutionrelative:casedocketsystem\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "24ywnyr5..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\24ywnyr5..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\24ywnyr5..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\24ywnyr5..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\24ywnyr5..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T17:31:35.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "rt3vwkur..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\rt3vwkur..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\rt3vwkur..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\rt3vwkur..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\rt3vwkur..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T17:21:51.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "zqwwitdp..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\zqwwitdp..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\zqwwitdp..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\zqwwitdp..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\zqwwitdp..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T16:52:25.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "knmgkttr..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\knmgkttr..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\knmgkttr..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\knmgkttr..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\knmgkttr..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T15:57:55.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ptohj5pu..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\ptohj5pu..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\ptohj5pu..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\ptohj5pu..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\ptohj5pu..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T15:39:45.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "nrrl3js0..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\nrrl3js0..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\nrrl3js0..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\nrrl3js0..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\nrrl3js0..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T15:25:38.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "qe2owe4w..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\qe2owe4w..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\qe2owe4w..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\qe2owe4w..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\qe2owe4w..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T15:16:07.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChargeOfficerDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-30T13:51:13.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "co4njylc..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\co4njylc..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\co4njylc..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\co4njylc..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\co4njylc..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T18:02:14.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "gmljwh2o..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\gmljwh2o..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\gmljwh2o..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\gmljwh2o..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\gmljwh2o..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T21:36:33.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "i15ll3lq..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\i15ll3lq..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\i15ll3lq..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\i15ll3lq..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\i15ll3lq..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T21:58:36.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "jnsw2u5b..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\jnsw2u5b..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\jnsw2u5b..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\jnsw2u5b..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\jnsw2u5b..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T22:25:17.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "pmjlzh0l..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\pmjlzh0l..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\pmjlzh0l..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\pmjlzh0l..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\pmjlzh0l..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T22:46:28.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ebjqdudr..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\ebjqdudr..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\ebjqdudr..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\ebjqdudr..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\ebjqdudr..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T23:03:42.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "eoangcnr..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\eoangcnr..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\eoangcnr..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\eoangcnr..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\eoangcnr..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T14:49:50.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "lrblwcdc..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\lrblwcdc..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\lrblwcdc..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\lrblwcdc..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\lrblwcdc..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T13:29:19.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "1ohmyzvx..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\1ohmyzvx..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\1ohmyzvx..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\1ohmyzvx..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\1ohmyzvx..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T02:38:13.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "tkyt53q1..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\tkyt53q1..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\tkyt53q1..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\tkyt53q1..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\tkyt53q1..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T02:38:12.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "crld05yy..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\crld05yy..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\crld05yy..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\crld05yy..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\crld05yy..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T02:38:10.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "k4dnwvtt..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\k4dnwvtt..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\k4dnwvtt..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\k4dnwvtt..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\k4dnwvtt..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T00:12:29.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "gcfqegyn..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\gcfqegyn..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\gcfqegyn..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\gcfqegyn..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\gcfqegyn..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T00:07:52.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "z0mwoicu..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\z0mwoicu..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\z0mwoicu..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\z0mwoicu..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\z0mwoicu..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-04T00:07:20.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "dbo.aspnet_Roles.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ComplaintDB/True/SqlTable/dbo.aspnet_Roles.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ComplaintDB/True/SqlTable/dbo.aspnet_Roles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-03T23:55:58.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "dbo.CaseFiles.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ComplaintDB/True/SqlTable/dbo.CaseFiles.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ComplaintDB/True/SqlTable/dbo.CaseFiles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-03T23:55:41.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "dbo.Complaints(3).data.sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints(3).data.sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints(3).data.sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints(3).data.sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints(3).data.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-03T23:54:18.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "dbo.Complaints(2).data.sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints(2).data.sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints(2).data.sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints(2).data.sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints(2).data.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-03T23:53:23.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "dbo.Complaints.data.sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints.data.sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints.data.sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints.data.sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\dbo.Complaints.data.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-03T23:51:58.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "mz4jbxej..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\mz4jbxej..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\mz4jbxej..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\mz4jbxej..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\mz4jbxej..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-03T22:26:21.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "bfgpwtvp..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\bfgpwtvp..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\bfgpwtvp..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\bfgpwtvp..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\bfgpwtvp..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-03T18:34:32.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "b3iqprwz..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\b3iqprwz..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\b3iqprwz..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\b3iqprwz..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\b3iqprwz..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-03T18:11:33.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "x4owcqt5..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\x4owcqt5..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\x4owcqt5..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\x4owcqt5..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\x4owcqt5..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-03T18:05:12.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "yypjtpuu..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\yypjtpuu..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\yypjtpuu..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\yypjtpuu..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\yypjtpuu..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-03T18:03:50.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ChargeOfficerDashboard 1.aspx",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\Downloads\\ChargeOfficerDashboard 1.aspx",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\Downloads\\ChargeOfficerDashboard 1.aspx",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\Downloads\\ChargeOfficerDashboard 1.aspx",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\Downloads\\ChargeOfficerDashboard 1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-01T05:40:26.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "sz23hjrp..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\sz23hjrp..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\sz23hjrp..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\sz23hjrp..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\sz23hjrp..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-01T02:44:12.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "efogbe5q..sql",
+              "DocumentMoniker": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\efogbe5q..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\efogbe5q..sql",
+              "ToolTip": "C:\\Users\\Sinethemba Khoza\\AppData\\Local\\Temp\\efogbe5q..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\Sinethemba Khoza\\AppData\\Local\\Temp\\efogbe5q..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-30T21:47:17.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "SQLQuery2.sql",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\SQLQuery2.sql",
+              "RelativeDocumentMoniker": "SQLQuery2.sql",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\SQLQuery2.sql",
+              "RelativeToolTip": "SQLQuery2.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-30T13:43:49.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateCaseFile.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\CreateCaseFile.aspx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\CreateCaseFile.aspx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\CreateCaseFile.aspx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\CreateCaseFile.aspx.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAcwJsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T17:27:47.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateCaseFile.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\CreateCaseFile.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\CreateCaseFile.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\CreateCaseFile.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\CreateCaseFile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-04T17:27:01.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChargeOfficerDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T13:51:14.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ViewDocket.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewDocket.aspx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ViewDocket.aspx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewDocket.aspx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ViewDocket.aspx.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T15:23:05.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "About.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\About.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\About.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\About.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-03T22:55:21.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CaptainDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\CaptainDashboard.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\CaptainDashboard.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\CaptainDashboard.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\CaptainDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-03T21:58:52.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ViewComplaint.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewComplaint.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ViewComplaint.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewComplaint.aspx.designer.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ViewComplaint.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T20:28:40.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ViewComplaint.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewComplaint.aspx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ViewComplaint.aspx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewComplaint.aspx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ViewComplaint.aspx.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAkwDMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T20:06:18.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ComplainantDashboard.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ComplainantDashboard.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ComplainantDashboard.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ComplainantDashboard.aspx.designer.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ComplainantDashboard.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T18:08:59.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Login.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Login.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Login.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-30T21:47:15.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ViewDockets.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewDockets.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ViewDockets.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewDockets.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ViewDockets.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-03T03:19:56.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ViewDocket.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewDocket.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ViewDocket.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewDocket.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ViewDocket.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-03T03:19:05.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ViewCaseFile.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewCaseFile.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ViewCaseFile.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewCaseFile.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ViewCaseFile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-03T03:17:53.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ViewComplaint.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewComplaint.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ViewComplaint.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ViewComplaint.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ViewComplaint.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-03T03:16:48.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Accused.ascx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Accused.ascx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Accused.ascx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Accused.ascx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Accused.ascx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T21:31:06.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Accused.ascx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Accused.ascx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Accused.ascx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Accused.ascx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Accused.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-10-02T21:10:15.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DocketEntry.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\DocketEntry.aspx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\DocketEntry.aspx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\DocketEntry.aspx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\DocketEntry.aspx.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAADwv+gAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T21:04:55.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DocketEntry.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\DocketEntry.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\DocketEntry.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\DocketEntry.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\DocketEntry.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-02T21:01:37.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Global.asax.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Global.asax.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:36:36.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Site.Master",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Site.Master",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Site.Master",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-02T13:32:19.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Site.css",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Content\\Site.css",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Content\\Site.css",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Content\\Site.css",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Content\\Site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-02T01:25:46.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Styles.css",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Content\\Styles.css",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Content\\Styles.css",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Content\\Styles.css",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Content\\Styles.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-02T00:57:02.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "RegisterComplainant.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterComplainant.aspx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\RegisterComplainant.aspx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterComplainant.aspx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\RegisterComplainant.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T13:20:42.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Login.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Login.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Login.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Login.aspx.designer.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Login.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:28:02.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "RegisterCaptain.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterCaptain.aspx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\RegisterCaptain.aspx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterCaptain.aspx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\RegisterCaptain.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T02:50:59.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "RegisterCaptain.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterCaptain.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\RegisterCaptain.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterCaptain.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\RegisterCaptain.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-01T02:49:59.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "RegisterChargeOfficer.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterChargeOfficer.aspx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\RegisterChargeOfficer.aspx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterChargeOfficer.aspx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\RegisterChargeOfficer.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T02:48:33.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "RegisterChargeOfficer.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterChargeOfficer.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\RegisterChargeOfficer.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterChargeOfficer.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\RegisterChargeOfficer.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-01T02:47:36.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "RegisterComplainant.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterComplainant.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\RegisterComplainant.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\RegisterComplainant.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\RegisterComplainant.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-01T02:37:46.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Login.aspx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Login.aspx.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAswJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T21:47:14.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T23:45:25.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ChargeOfficerDashboard.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx.designer.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ChargeOfficerDashboard.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T13:51:15.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ComplainantDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ComplainantDashboard.aspx",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ComplainantDashboard.aspx",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ComplainantDashboard.aspx",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ComplainantDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-30T13:40:37.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Web.config",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Web.config",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Web.config",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-30T13:14:11.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CaptainDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\CaptainDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\CaptainDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\CaptainDashboard.aspx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\CaptainDashboard.aspx.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwEgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T12:20:13.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ComplainantDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ComplainantDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\ComplainantDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\ComplainantDashboard.aspx.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\ComplainantDashboard.aspx.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAA8wI0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T12:16:39.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "CASEDOCKETSYSTEM\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\CC\\Documents\\CRIME REPORTING \u0026 DOCKET MANAGEMENT\\CASEDOCKETSYSTEM\\CASEDOCKETSYSTEM\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "CASEDOCKETSYSTEM\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T23:49:46.851Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

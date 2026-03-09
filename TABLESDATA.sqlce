@@ -1,0 +1,509 @@
+﻿-- Script Date: 10/4/2025 3:35 AM  - ErikEJ.SqlCeScripting version 3.5.2.102
+SELECT 1;
+PRAGMA foreign_keys=OFF;
+BEGIN TRANSACTION;
+CREATE TABLE [Users] (
+  [Id] INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL
+, [Username] nvarchar(50) NULL COLLATE NOCASE
+, [PasswordHash] ntext NOT NULL
+, [Role] ntext NOT NULL
+, [OfficerID] ntext NULL
+, [PhoneNumber] ntext NULL
+, [Email] ntext NULL
+, [ResidentialAddress] ntext NULL
+, [FirstNames] ntext NULL
+, [Surname] ntext NULL
+, [IDNumber] ntext NULL
+);
+CREATE TABLE [Complaints] (
+  [Id] INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL
+, [ComplainantId] int NOT NULL
+, [Description] nvarchar(500) NOT NULL COLLATE NOCASE
+, [Status] int NOT NULL
+, [CrimeType] nvarchar(50) NULL COLLATE NOCASE
+, [AccusedNumber] nvarchar(100) NULL COLLATE NOCASE
+, [CreatedDate] datetime NULL
+, CONSTRAINT [FK__Complaint__Compl__38996AB5] FOREIGN KEY ([ComplainantId]) REFERENCES [Users] ([Id]) ON DELETE CASCADE ON UPDATE NO ACTION
+);
+CREATE TABLE [EvidenceRecords] (
+  [Id] INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL
+, [ComplaintId] int NOT NULL
+, [FilePath] nvarchar(1000) NOT NULL COLLATE NOCASE
+, [FileType] nvarchar(50) NULL COLLATE NOCASE
+, [UploadDate] datetime NOT NULL
+, CONSTRAINT [FK__EvidenceR__Compl__4222D4EF] FOREIGN KEY ([ComplaintId]) REFERENCES [Complaints] ([Id]) ON DELETE CASCADE ON UPDATE NO ACTION
+);
+CREATE TABLE [CaseFiles] (
+  [Id] INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL
+, [ComplaintId] int NOT NULL
+, [ChargeOfficerId] int NOT NULL
+, [Details] nvarchar(500) NULL COLLATE NOCASE
+, [DocketEligible] bit NOT NULL
+, CONSTRAINT [FK__CaseFiles__Charg__3C69FB99] FOREIGN KEY ([ChargeOfficerId]) REFERENCES [Users] ([Id]) ON DELETE NO ACTION ON UPDATE NO ACTION
+, CONSTRAINT [FK__CaseFiles__Compl__3B75D760] FOREIGN KEY ([ComplaintId]) REFERENCES [Complaints] ([Id]) ON DELETE CASCADE ON UPDATE NO ACTION
+);
+CREATE TABLE [Dockets] (
+  [Id] INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL
+, [CaseFileId] int NOT NULL
+, [Details] nvarchar(500) NULL COLLATE NOCASE
+, CONSTRAINT [FK__Dockets__CaseFil__3F466844] FOREIGN KEY ([CaseFileId]) REFERENCES [CaseFiles] ([Id]) ON DELETE CASCADE ON UPDATE NO ACTION
+);
+CREATE TABLE [aspnet_WebEvent_Events] (
+  [EventId] nchar(32) NOT NULL
+, [EventTimeUtc] datetime NOT NULL
+, [EventTime] datetime NOT NULL
+, [EventType] nvarchar(256) NOT NULL COLLATE NOCASE
+, [EventSequence] numeric(19,0) NOT NULL
+, [EventOccurrence] numeric(19,0) NOT NULL
+, [EventCode] int NOT NULL
+, [EventDetailCode] int NOT NULL
+, [Message] nvarchar(1024) NULL COLLATE NOCASE
+, [ApplicationPath] nvarchar(256) NULL COLLATE NOCASE
+, [ApplicationVirtualPath] nvarchar(256) NULL COLLATE NOCASE
+, [MachineName] nvarchar(256) NOT NULL COLLATE NOCASE
+, [RequestUrl] nvarchar(1024) NULL COLLATE NOCASE
+, [ExceptionType] nvarchar(256) NULL COLLATE NOCASE
+, [Details] ntext NULL
+, CONSTRAINT [PK__aspnet_W__7944C81012651085] PRIMARY KEY ([EventId])
+);
+CREATE TABLE [aspnet_SchemaVersions] (
+  [Feature] nvarchar(128) NOT NULL
+, [CompatibleSchemaVersion] nvarchar(128) NOT NULL COLLATE NOCASE
+, [IsCurrentVersion] bit NOT NULL
+, CONSTRAINT [PK__aspnet_S__5A1E6BC1993DB5D9] PRIMARY KEY ([Feature],[CompatibleSchemaVersion])
+);
+CREATE TABLE [aspnet_Applications] (
+  [ApplicationName] nvarchar(256) NOT NULL
+, [LoweredApplicationName] nvarchar(256) NOT NULL COLLATE NOCASE
+, [ApplicationId] uniqueidentifier NOT NULL
+, [Description] nvarchar(256) NULL COLLATE NOCASE
+, CONSTRAINT [PK__aspnet_A__C93A4C98BD2EE2D8] PRIMARY KEY ([ApplicationId])
+);
+CREATE TABLE [aspnet_Users] (
+  [ApplicationId] uniqueidentifier NOT NULL
+, [UserId] uniqueidentifier NOT NULL
+, [UserName] nvarchar(256) NOT NULL COLLATE NOCASE
+, [LoweredUserName] nvarchar(256) NOT NULL COLLATE NOCASE
+, [MobileAlias] nvarchar(16) NULL COLLATE NOCASE
+, [IsAnonymous] bit DEFAULT (0) NOT NULL
+, [LastActivityDate] datetime NOT NULL
+, CONSTRAINT [PK__aspnet_U__1788CC4D533497C2] PRIMARY KEY ([UserId])
+, CONSTRAINT [FK__aspnet_Us__Appli__5070F446] FOREIGN KEY ([ApplicationId]) REFERENCES [aspnet_Applications] ([ApplicationId]) ON DELETE NO ACTION ON UPDATE NO ACTION
+);
+CREATE TABLE [aspnet_Profile] (
+  [UserId] uniqueidentifier NOT NULL
+, [PropertyNames] ntext NOT NULL
+, [PropertyValuesString] ntext NOT NULL
+, [PropertyValuesBinary] image NOT NULL
+, [LastUpdatedDate] datetime NOT NULL
+, CONSTRAINT [PK__aspnet_P__1788CC4CD21BEE60] PRIMARY KEY ([UserId])
+, CONSTRAINT [FK__aspnet_Pr__UserI__75A278F5] FOREIGN KEY ([UserId]) REFERENCES [aspnet_Users] ([UserId]) ON DELETE NO ACTION ON UPDATE NO ACTION
+);
+CREATE TABLE [aspnet_Roles] (
+  [ApplicationId] uniqueidentifier NOT NULL
+, [RoleId] uniqueidentifier NOT NULL
+, [RoleName] nvarchar(256) NOT NULL COLLATE NOCASE
+, [LoweredRoleName] nvarchar(256) NOT NULL COLLATE NOCASE
+, [Description] nvarchar(256) NULL COLLATE NOCASE
+, CONSTRAINT [PK__aspnet_R__8AFACE1B577CB5EE] PRIMARY KEY ([RoleId])
+, CONSTRAINT [FK__aspnet_Ro__Appli__7F2BE32F] FOREIGN KEY ([ApplicationId]) REFERENCES [aspnet_Applications] ([ApplicationId]) ON DELETE NO ACTION ON UPDATE NO ACTION
+);
+CREATE TABLE [aspnet_UsersInRoles] (
+  [UserId] uniqueidentifier NOT NULL
+, [RoleId] uniqueidentifier NOT NULL
+, CONSTRAINT [PK__aspnet_U__AF2760ADB811B847] PRIMARY KEY ([UserId],[RoleId])
+, CONSTRAINT [FK__aspnet_Us__RoleI__03F0984C] FOREIGN KEY ([RoleId]) REFERENCES [aspnet_Roles] ([RoleId]) ON DELETE NO ACTION ON UPDATE NO ACTION
+, CONSTRAINT [FK__aspnet_Us__UserI__02FC7413] FOREIGN KEY ([UserId]) REFERENCES [aspnet_Users] ([UserId]) ON DELETE NO ACTION ON UPDATE NO ACTION
+);
+CREATE TABLE [aspnet_Paths] (
+  [ApplicationId] uniqueidentifier NOT NULL
+, [PathId] uniqueidentifier NOT NULL
+, [Path] nvarchar(256) NOT NULL COLLATE NOCASE
+, [LoweredPath] nvarchar(256) NOT NULL COLLATE NOCASE
+, CONSTRAINT [PK__aspnet_P__CD67DC585D7A991F] PRIMARY KEY ([PathId])
+, CONSTRAINT [FK__aspnet_Pa__Appli__123EB7A3] FOREIGN KEY ([ApplicationId]) REFERENCES [aspnet_Applications] ([ApplicationId]) ON DELETE NO ACTION ON UPDATE NO ACTION
+);
+CREATE TABLE [aspnet_PersonalizationPerUser] (
+  [Id] uniqueidentifier NOT NULL
+, [PathId] uniqueidentifier NULL
+, [UserId] uniqueidentifier NULL
+, [PageSettings] image NOT NULL
+, [LastUpdatedDate] datetime NOT NULL
+, CONSTRAINT [PK__aspnet_P__3214EC06409F050F] PRIMARY KEY ([Id])
+, CONSTRAINT [FK__aspnet_Pe__PathI__1BC821DD] FOREIGN KEY ([PathId]) REFERENCES [aspnet_Paths] ([PathId]) ON DELETE NO ACTION ON UPDATE NO ACTION
+, CONSTRAINT [FK__aspnet_Pe__UserI__1CBC4616] FOREIGN KEY ([UserId]) REFERENCES [aspnet_Users] ([UserId]) ON DELETE NO ACTION ON UPDATE NO ACTION
+);
+CREATE TABLE [aspnet_PersonalizationAllUsers] (
+  [PathId] uniqueidentifier NOT NULL
+, [PageSettings] image NOT NULL
+, [LastUpdatedDate] datetime NOT NULL
+, CONSTRAINT [PK__aspnet_P__CD67DC59B3459119] PRIMARY KEY ([PathId])
+, CONSTRAINT [FK__aspnet_Pe__PathI__17F790F9] FOREIGN KEY ([PathId]) REFERENCES [aspnet_Paths] ([PathId]) ON DELETE NO ACTION ON UPDATE NO ACTION
+);
+CREATE TABLE [aspnet_Membership] (
+  [ApplicationId] uniqueidentifier NOT NULL
+, [UserId] uniqueidentifier NOT NULL
+, [Password] nvarchar(128) NOT NULL COLLATE NOCASE
+, [PasswordFormat] int DEFAULT (0) NOT NULL
+, [PasswordSalt] nvarchar(128) NOT NULL COLLATE NOCASE
+, [MobilePIN] nvarchar(16) NULL COLLATE NOCASE
+, [Email] nvarchar(256) NULL COLLATE NOCASE
+, [LoweredEmail] nvarchar(256) NULL COLLATE NOCASE
+, [PasswordQuestion] nvarchar(256) NULL COLLATE NOCASE
+, [PasswordAnswer] nvarchar(128) NULL COLLATE NOCASE
+, [IsApproved] bit NOT NULL
+, [IsLockedOut] bit NOT NULL
+, [CreateDate] datetime NOT NULL
+, [LastLoginDate] datetime NOT NULL
+, [LastPasswordChangedDate] datetime NOT NULL
+, [LastLockoutDate] datetime NOT NULL
+, [FailedPasswordAttemptCount] int NOT NULL
+, [FailedPasswordAttemptWindowStart] datetime NOT NULL
+, [FailedPasswordAnswerAttemptCount] int NOT NULL
+, [FailedPasswordAnswerAttemptWindowStart] datetime NOT NULL
+, [Comment] ntext NULL
+, CONSTRAINT [PK__aspnet_M__1788CC4DB99DD924] PRIMARY KEY ([UserId])
+, CONSTRAINT [FK__aspnet_Me__Appli__60A75C0F] FOREIGN KEY ([ApplicationId]) REFERENCES [aspnet_Applications] ([ApplicationId]) ON DELETE NO ACTION ON UPDATE NO ACTION
+, CONSTRAINT [FK__aspnet_Me__UserI__619B8048] FOREIGN KEY ([UserId]) REFERENCES [aspnet_Users] ([UserId]) ON DELETE NO ACTION ON UPDATE NO ACTION
+);
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+1,'charge1','0xE38AD214943DAAD1D64C102FAEC29DE4AFE9DA3D','ChargeOfficer','OFF001','1234567890','charge@example.com','123 Officer St','Charge','Officer','1234567890123');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+2,'captain1','0x2AA60A8FF7FCD473D321E0146AFD9E26DF395147','Captain','CAP001','0987654321','captain@example.com','456 Captain Ave','Captain','One','9876543210987');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+3,'complainant1','0x1119CFD37EE247357E034A08D844EEA25F6FD20F','Complainant',NULL,'5555555555','complainant@example.com','789 Complainant Rd','Complainant','One','5555555555555');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+4,'charge1','0xE38AD214943DAAD1D64C102FAEC29DE4AFE9DA3D','ChargeOfficer','OFF001','1234567890','charge@example.com','123 Officer St','Charge','Officer','1234567890123');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+5,'captain1','0x2AA60A8FF7FCD473D321E0146AFD9E26DF395147','Captain','CAP001','0987654321','captain@example.com','456 Captain Ave','Captain','One','9876543210987');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+6,'complainant1','0x1119CFD37EE247357E034A08D844EEA25F6FD20F','Complainant',NULL,'5555555555','complainant@example.com','789 Complainant Rd','Complainant','One','5555555555555');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+7,'Mila52','727983D7699658CFD1B8B2C760EFE3496451FAD5','Complainant',NULL,'0780362709','milatwantwa522@yahoo.com','5140 ngqeleni','Milan','Twantwa','0307306412088');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+8,'Mila522','CB449D32AF0B7F31456D50D13A5CC7E397A8DDEB','Complainant',NULL,'0780362709','milatwantwa522@yahoo.com','5140 ngqeleni','Milan','Twantwa','0307306412088');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+9,'Mila5222','CB449D32AF0B7F31456D50D13A5CC7E397A8DDEB','Complainant',NULL,'0780362709','milatwantwa522@yahoo.com','5140 ngqeleni','Milan','Twantwa','0307306412088');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+10,'Mila50','6B696EA4ADCB3A9017BC92A89FFB3CE5CC456BA4','Complainant',NULL,'0780362709','milatwantwa522@yahoo.com','5140 ngqeleni','Milan','Twantwa','0307306412088');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+11,'charge1','0xE38AD214943DAAD1D64C102FAEC29DE4AFE9DA3D','ChargeOfficer','OFF001','1234567890','charge@example.com','123 Officer St','Charge','Officer','1234567890123');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+12,'captain1','0x2AA60A8FF7FCD473D321E0146AFD9E26DF395147','Captain','CAP001','0987654321','captain@example.com','456 Captain Ave','Captain','One','9876543210987');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+13,'complainant1','0x1119CFD37EE247357E034A08D844EEA25F6FD20F','Complainant',NULL,'5555555555','complainant@example.com','789 Complainant Rd','Complainant','One','5555555555555');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+14,'Mila51','CB449D32AF0B7F31456D50D13A5CC7E397A8DDEB','ChargeOfficer','522','0780362709','milatwantwa522@yahoo.com','5140 ngqeleni',NULL,NULL,NULL);
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+15,'Mila53','CB449D32AF0B7F31456D50D13A5CC7E397A8DDEB','Captain','522','0780362709','milatwantwa522@yahoo.com','5140 ngqeleni',NULL,NULL,NULL);
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+1011,'milatwantwa522@yahoo.com','CB449D32AF0B7F31456D50D13A5CC7E397A8DDEB','Complainant',NULL,'0780362709','milatwantwa522@yahoo.com','5140 ngqeleni','Milan','Twantwa','0407306412088');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+1012,'mila500','CB449D32AF0B7F31456D50D13A5CC7E397A8DDEB','Complainant',NULL,'0780362709','milatwantwa522@yahoo.com','5140 ngqeleni','Milan','Twantwa','0407306412088');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+1013,'mila5000','85AB8FC5458B295F9F789FBBE182FD3F848BD029','Complainant',NULL,'0780362709','milatwantwa522@yahoo.com','5140 ngqeleni','Milan','Twantwa','0407306412088');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+1014,'twantwa','025FE530EFCC3BE53E8F9E061D79F9330112003C','Complainant',NULL,'0780362709','milatwantwa522@yahoo.com','5140 ngqeleni','Milan','Twantwa','0407306412088');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+1015,'twantwa52','025FE530EFCC3BE53E8F9E061D79F9330112003C','Complainant',NULL,'0780362709','milatwantwa522@yahoo.com','5140 ngqeleni','Milan','Twantwa','0307306412088');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+1016,'sinje','383DDC8031AC28D67628EB85FE83EFD3EF6D6D96','Complainant',NULL,'0780362709','milatwantwa522@yahoo.com','5140 ngqeleni','Milan','Twantwa','0307306412088');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+1017,'mphathi','667E624FB37408BA37177B3807FAFA63C5A8332A','Complainant',NULL,'0780362709','milatwantwa522@yahoo.com','5140 ngqeleni','Milan','Twantwa','0307306412088');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+1018,'mphathisitole_d984','8CB2237D0679CA88DB6464EAC60DA96345513964','Complainant',NULL,'079997678','mphathisitole@gmail.com','','mphathi','Sthole','0708076754333');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+1023,NULL,'CB449D32AF0B7F31456D50D13A5CC7E397A8DDEB','Complainant',NULL,'0795858855','22379157@dut4life.ac.za',NULL,'school','trouble','0603050375744');
+INSERT INTO [Users] ([Id],[Username],[PasswordHash],[Role],[OfficerID],[PhoneNumber],[Email],[ResidentialAddress],[FirstNames],[Surname],[IDNumber]) VALUES (
+1024,NULL,'CB449D32AF0B7F31456D50D13A5CC7E397A8DDEB','Complainant',NULL,'o734190019','22167363@dut4life.ac.za',NULL,'Sne','khoza','0307306412088');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+1,3,'Sample complaint for testing',4,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+2,3,'Another sample complaint',4,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+3,3,'Sample complaint for testing',3,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+4,6,'Sample complaint for testing',3,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+5,3,'Another sample complaint',3,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+6,6,'Another sample complaint',3,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+7,3,'Sample complaint for testing',3,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+8,6,'Sample complaint for testing',3,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+9,13,'Sample complaint for testing',3,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+10,3,'Another sample complaint',3,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+11,6,'Another sample complaint',3,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+12,13,'Another sample complaint',3,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+13,10,'i got killed',4,NULL,NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+1007,1024,'',0,'Murder',NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+1008,1011,'',0,'Rape',NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+1009,1023,'',0,'Rape',NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+1010,1023,'',0,'Murder',NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+1011,1023,'',0,'Burglary',NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [Complaints] ([Id],[ComplainantId],[Description],[Status],[CrimeType],[AccusedNumber],[CreatedDate]) VALUES (
+1012,1024,'',0,'Murder',NULL,'2025-10-04 02:08:07.040');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+1,1,'~/Evidence/sample.jpg','jpg','2025-09-30 14:42:56.103');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+2,1,'~/Evidence/sample.jpg','jpg','2025-09-30 14:43:10.350');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+3,3,'~/Evidence/sample.jpg','jpg','2025-09-30 14:43:10.350');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+4,4,'~/Evidence/sample.jpg','jpg','2025-09-30 14:43:10.350');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+5,1,'~/Evidence/sample.jpg','jpg','2025-09-30 15:46:48.790');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+6,3,'~/Evidence/sample.jpg','jpg','2025-09-30 15:46:48.790');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+7,4,'~/Evidence/sample.jpg','jpg','2025-09-30 15:46:48.790');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+8,7,'~/Evidence/sample.jpg','jpg','2025-09-30 15:46:48.790');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+9,8,'~/Evidence/sample.jpg','jpg','2025-09-30 15:46:48.790');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+10,9,'~/Evidence/sample.jpg','jpg','2025-09-30 15:46:48.790');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+11,13,'~/Evidence/WIN_20241002_07_44_28_Pro.jpg','jpg','2025-09-30 16:15:35.630');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+1005,1007,'~/Evidence/Scan 22 Aug 24 21·04·57 17243535035261.jpeg','jpeg','2025-10-03 21:17:52.673');
+INSERT INTO [EvidenceRecords] ([Id],[ComplaintId],[FilePath],[FileType],[UploadDate]) VALUES (
+1006,1008,'~/Evidence/Scan 22 Aug 24 21·04·57 17243535035261.jpeg','jpeg','2025-10-03 21:46:43.790');
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+1,1,1,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+2,1,1,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+3,3,1,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+4,4,1,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+5,1,4,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+6,3,4,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+7,4,4,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+8,1,1,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+9,1,4,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+10,1,11,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+11,3,1,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+12,3,4,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+13,3,11,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+14,4,1,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+15,4,4,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+16,4,11,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+17,7,1,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+18,7,4,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+19,7,11,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+20,8,1,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+21,8,4,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+22,8,11,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+23,9,1,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+24,9,4,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+25,9,11,'Case file for sample complaint',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+26,2,14,'Case file for complaint 2',0);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+27,13,14,'Case file for complaint 13',1);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+28,4,14,'Case file for complaint 4',0);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+1008,6,14,'Case file for complaint 6',0);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+1009,7,14,'Case file for complaint 7',0);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+1010,8,14,'Case file for complaint 8',0);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+1011,9,14,'Case file for complaint 9',0);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+1012,10,14,'Case file for complaint 10',0);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+1013,11,14,'Case file for complaint 11',0);
+INSERT INTO [CaseFiles] ([Id],[ComplaintId],[ChargeOfficerId],[Details],[DocketEligible]) VALUES (
+1014,12,14,'Case file for complaint 12',0);
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+1,1,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+2,1,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+3,2,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+4,3,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+5,4,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+6,5,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+7,6,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+8,7,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+9,1,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+10,2,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+11,3,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+12,4,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+13,5,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+14,6,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+15,7,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+16,8,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+17,9,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+18,10,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+19,11,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+20,12,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+21,13,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+22,14,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+23,15,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+24,16,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+25,17,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+26,18,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+27,19,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+28,20,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+29,21,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+30,22,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+31,23,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+32,24,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+33,25,'Docket for sample case file');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+1009,27,'Docket for case file 27');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+1010,27,'Docket for case file 27');
+INSERT INTO [Dockets] ([Id],[CaseFileId],[Details]) VALUES (
+1011,27,'Docket for case file 27');
+INSERT INTO [aspnet_SchemaVersions] ([Feature],[CompatibleSchemaVersion],[IsCurrentVersion]) VALUES (
+'common','1',1);
+INSERT INTO [aspnet_SchemaVersions] ([Feature],[CompatibleSchemaVersion],[IsCurrentVersion]) VALUES (
+'health monitoring','1',1);
+INSERT INTO [aspnet_SchemaVersions] ([Feature],[CompatibleSchemaVersion],[IsCurrentVersion]) VALUES (
+'membership','1',1);
+INSERT INTO [aspnet_SchemaVersions] ([Feature],[CompatibleSchemaVersion],[IsCurrentVersion]) VALUES (
+'personalization','1',1);
+INSERT INTO [aspnet_SchemaVersions] ([Feature],[CompatibleSchemaVersion],[IsCurrentVersion]) VALUES (
+'profile','1',1);
+INSERT INTO [aspnet_SchemaVersions] ([Feature],[CompatibleSchemaVersion],[IsCurrentVersion]) VALUES (
+'role manager','1',1);
+INSERT INTO [aspnet_Applications] ([ApplicationName],[LoweredApplicationName],[ApplicationId],[Description]) VALUES (
+'/','/','f0174b2d-568a-4be0-be5a-bbc148ab08c8',NULL);
+INSERT INTO [aspnet_Users] ([ApplicationId],[UserId],[UserName],[LoweredUserName],[MobileAlias],[IsAnonymous],[LastActivityDate]) VALUES (
+'f0174b2d-568a-4be0-be5a-bbc148ab08c8','98d105e6-9675-45db-bc70-07d0c05d8771','twantwa','twantwa',NULL,0,'2025-10-01 01:04:15.000');
+INSERT INTO [aspnet_Users] ([ApplicationId],[UserId],[UserName],[LoweredUserName],[MobileAlias],[IsAnonymous],[LastActivityDate]) VALUES (
+'f0174b2d-568a-4be0-be5a-bbc148ab08c8','6e0d3ebf-2430-42b1-8de7-359be6f6050a','twantwa52','twantwa52',NULL,0,'2025-10-01 01:50:30.000');
+INSERT INTO [aspnet_Users] ([ApplicationId],[UserId],[UserName],[LoweredUserName],[MobileAlias],[IsAnonymous],[LastActivityDate]) VALUES (
+'f0174b2d-568a-4be0-be5a-bbc148ab08c8','b2f060ee-5df2-4ddb-838e-53907f75dd63','Mila50','mila50',NULL,0,'2025-09-30 13:28:10.000');
+INSERT INTO [aspnet_Users] ([ApplicationId],[UserId],[UserName],[LoweredUserName],[MobileAlias],[IsAnonymous],[LastActivityDate]) VALUES (
+'f0174b2d-568a-4be0-be5a-bbc148ab08c8','e7e47562-7357-49c9-9bdc-df7fb44268aa','mila5000','mila5000',NULL,0,'2025-10-01 00:57:16.000');
+INSERT INTO [aspnet_Roles] ([ApplicationId],[RoleId],[RoleName],[LoweredRoleName],[Description]) VALUES (
+'f0174b2d-568a-4be0-be5a-bbc148ab08c8','20de4496-e5d1-4bab-a6fb-b2f9e87af99f','Complainant','complainant',NULL);
+INSERT INTO [aspnet_UsersInRoles] ([UserId],[RoleId]) VALUES (
+'98d105e6-9675-45db-bc70-07d0c05d8771','20de4496-e5d1-4bab-a6fb-b2f9e87af99f');
+INSERT INTO [aspnet_UsersInRoles] ([UserId],[RoleId]) VALUES (
+'6e0d3ebf-2430-42b1-8de7-359be6f6050a','20de4496-e5d1-4bab-a6fb-b2f9e87af99f');
+INSERT INTO [aspnet_UsersInRoles] ([UserId],[RoleId]) VALUES (
+'b2f060ee-5df2-4ddb-838e-53907f75dd63','20de4496-e5d1-4bab-a6fb-b2f9e87af99f');
+INSERT INTO [aspnet_UsersInRoles] ([UserId],[RoleId]) VALUES (
+'e7e47562-7357-49c9-9bdc-df7fb44268aa','20de4496-e5d1-4bab-a6fb-b2f9e87af99f');
+INSERT INTO [aspnet_Membership] ([ApplicationId],[UserId],[Password],[PasswordFormat],[PasswordSalt],[MobilePIN],[Email],[LoweredEmail],[PasswordQuestion],[PasswordAnswer],[IsApproved],[IsLockedOut],[CreateDate],[LastLoginDate],[LastPasswordChangedDate],[LastLockoutDate],[FailedPasswordAttemptCount],[FailedPasswordAttemptWindowStart],[FailedPasswordAnswerAttemptCount],[FailedPasswordAnswerAttemptWindowStart],[Comment]) VALUES (
+'f0174b2d-568a-4be0-be5a-bbc148ab08c8','98d105e6-9675-45db-bc70-07d0c05d8771','bglUkywkCqkQgz9o7I/Jzq8JZUM=',1,'YpGBuqshm2emXScNTnt+uw==',NULL,'milatwantwa522@yahoo.com','milatwantwa522@yahoo.com',NULL,NULL,1,0,'2025-10-01 01:04:15.000','2025-10-01 01:04:15.000','2025-10-01 01:04:15.000','1754-01-01 00:00:00.000',0,'1754-01-01 00:00:00.000',0,'1754-01-01 00:00:00.000',NULL);
+INSERT INTO [aspnet_Membership] ([ApplicationId],[UserId],[Password],[PasswordFormat],[PasswordSalt],[MobilePIN],[Email],[LoweredEmail],[PasswordQuestion],[PasswordAnswer],[IsApproved],[IsLockedOut],[CreateDate],[LastLoginDate],[LastPasswordChangedDate],[LastLockoutDate],[FailedPasswordAttemptCount],[FailedPasswordAttemptWindowStart],[FailedPasswordAnswerAttemptCount],[FailedPasswordAnswerAttemptWindowStart],[Comment]) VALUES (
+'f0174b2d-568a-4be0-be5a-bbc148ab08c8','6e0d3ebf-2430-42b1-8de7-359be6f6050a','e7Rwzot5oBTnaQnAvb/pdL0Yqms=',1,'+mGMbZfw/3U1fGiRIRYddw==',NULL,'milatwantwa522@yahoo.com','milatwantwa522@yahoo.com',NULL,NULL,1,0,'2025-10-01 01:50:30.000','2025-10-01 01:50:30.000','2025-10-01 01:50:30.000','1754-01-01 00:00:00.000',0,'1754-01-01 00:00:00.000',0,'1754-01-01 00:00:00.000',NULL);
+INSERT INTO [aspnet_Membership] ([ApplicationId],[UserId],[Password],[PasswordFormat],[PasswordSalt],[MobilePIN],[Email],[LoweredEmail],[PasswordQuestion],[PasswordAnswer],[IsApproved],[IsLockedOut],[CreateDate],[LastLoginDate],[LastPasswordChangedDate],[LastLockoutDate],[FailedPasswordAttemptCount],[FailedPasswordAttemptWindowStart],[FailedPasswordAnswerAttemptCount],[FailedPasswordAnswerAttemptWindowStart],[Comment]) VALUES (
+'f0174b2d-568a-4be0-be5a-bbc148ab08c8','b2f060ee-5df2-4ddb-838e-53907f75dd63','HgMfcKqQFfjH8cQi49OPSYpVsuE=',1,'sOR2gy6IWm96oro20cEJFw==',NULL,'milatwantwa522@yahoo.com','milatwantwa522@yahoo.com',NULL,NULL,1,0,'2025-09-30 13:28:10.000','2025-09-30 13:28:10.000','2025-09-30 13:28:10.000','1754-01-01 00:00:00.000',0,'1754-01-01 00:00:00.000',0,'1754-01-01 00:00:00.000',NULL);
+INSERT INTO [aspnet_Membership] ([ApplicationId],[UserId],[Password],[PasswordFormat],[PasswordSalt],[MobilePIN],[Email],[LoweredEmail],[PasswordQuestion],[PasswordAnswer],[IsApproved],[IsLockedOut],[CreateDate],[LastLoginDate],[LastPasswordChangedDate],[LastLockoutDate],[FailedPasswordAttemptCount],[FailedPasswordAttemptWindowStart],[FailedPasswordAnswerAttemptCount],[FailedPasswordAnswerAttemptWindowStart],[Comment]) VALUES (
+'f0174b2d-568a-4be0-be5a-bbc148ab08c8','e7e47562-7357-49c9-9bdc-df7fb44268aa','fjANbjECWI5473+DTe+3ITV0Om4=',1,'tFXbcdDdG6bgOvT4DPQEyQ==',NULL,'milatwantwa522@yahoo.com','milatwantwa522@yahoo.com',NULL,NULL,1,0,'2025-10-01 00:57:16.000','2025-10-01 00:57:16.000','2025-10-01 00:57:16.000','1754-01-01 00:00:00.000',0,'1754-01-01 00:00:00.000',0,'1754-01-01 00:00:00.000',NULL);
+CREATE INDEX [aspnet_Applications_aspnet_Applications_Index] ON [aspnet_Applications] ([LoweredApplicationName] ASC);
+CREATE UNIQUE INDEX [aspnet_Applications_UQ__aspnet_A__17477DE408D6F69A] ON [aspnet_Applications] ([LoweredApplicationName] ASC);
+CREATE UNIQUE INDEX [aspnet_Applications_UQ__aspnet_A__30910331132368B0] ON [aspnet_Applications] ([ApplicationName] ASC);
+CREATE UNIQUE INDEX [aspnet_Users_aspnet_Users_Index] ON [aspnet_Users] ([ApplicationId] ASC,[LoweredUserName] ASC);
+CREATE INDEX [aspnet_Users_aspnet_Users_Index2] ON [aspnet_Users] ([ApplicationId] ASC,[LastActivityDate] ASC);
+CREATE UNIQUE INDEX [aspnet_Roles_aspnet_Roles_index1] ON [aspnet_Roles] ([ApplicationId] ASC,[LoweredRoleName] ASC);
+CREATE INDEX [aspnet_UsersInRoles_aspnet_UsersInRoles_index] ON [aspnet_UsersInRoles] ([RoleId] ASC);
+CREATE UNIQUE INDEX [aspnet_Paths_aspnet_Paths_index] ON [aspnet_Paths] ([ApplicationId] ASC,[LoweredPath] ASC);
+CREATE UNIQUE INDEX [aspnet_PersonalizationPerUser_aspnet_PersonalizationPerUser_index1] ON [aspnet_PersonalizationPerUser] ([PathId] ASC,[UserId] ASC);
+CREATE UNIQUE INDEX [aspnet_PersonalizationPerUser_aspnet_PersonalizationPerUser_ncindex2] ON [aspnet_PersonalizationPerUser] ([UserId] ASC,[PathId] ASC);
+CREATE INDEX [aspnet_Membership_aspnet_Membership_index] ON [aspnet_Membership] ([ApplicationId] ASC,[LoweredEmail] ASC);
+CREATE TRIGGER [fki_Complaints_ComplainantId_Users_Id] BEFORE Insert ON [Complaints] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table Complaints violates foreign key constraint FK__Complaint__Compl__38996AB5') WHERE NOT EXISTS (SELECT * FROM Users WHERE  Id = NEW.ComplainantId); END;
+CREATE TRIGGER [fku_Complaints_ComplainantId_Users_Id] BEFORE Update ON [Complaints] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table Complaints violates foreign key constraint FK__Complaint__Compl__38996AB5') WHERE NOT EXISTS (SELECT * FROM Users WHERE  Id = NEW.ComplainantId); END;
+CREATE TRIGGER [fki_EvidenceRecords_ComplaintId_Complaints_Id] BEFORE Insert ON [EvidenceRecords] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table EvidenceRecords violates foreign key constraint FK__EvidenceR__Compl__4222D4EF') WHERE NOT EXISTS (SELECT * FROM Complaints WHERE  Id = NEW.ComplaintId); END;
+CREATE TRIGGER [fku_EvidenceRecords_ComplaintId_Complaints_Id] BEFORE Update ON [EvidenceRecords] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table EvidenceRecords violates foreign key constraint FK__EvidenceR__Compl__4222D4EF') WHERE NOT EXISTS (SELECT * FROM Complaints WHERE  Id = NEW.ComplaintId); END;
+CREATE TRIGGER [fki_CaseFiles_ChargeOfficerId_Users_Id] BEFORE Insert ON [CaseFiles] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table CaseFiles violates foreign key constraint FK__CaseFiles__Charg__3C69FB99') WHERE NOT EXISTS (SELECT * FROM Users WHERE  Id = NEW.ChargeOfficerId); END;
+CREATE TRIGGER [fku_CaseFiles_ChargeOfficerId_Users_Id] BEFORE Update ON [CaseFiles] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table CaseFiles violates foreign key constraint FK__CaseFiles__Charg__3C69FB99') WHERE NOT EXISTS (SELECT * FROM Users WHERE  Id = NEW.ChargeOfficerId); END;
+CREATE TRIGGER [fki_CaseFiles_ComplaintId_Complaints_Id] BEFORE Insert ON [CaseFiles] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table CaseFiles violates foreign key constraint FK__CaseFiles__Compl__3B75D760') WHERE NOT EXISTS (SELECT * FROM Complaints WHERE  Id = NEW.ComplaintId); END;
+CREATE TRIGGER [fku_CaseFiles_ComplaintId_Complaints_Id] BEFORE Update ON [CaseFiles] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table CaseFiles violates foreign key constraint FK__CaseFiles__Compl__3B75D760') WHERE NOT EXISTS (SELECT * FROM Complaints WHERE  Id = NEW.ComplaintId); END;
+CREATE TRIGGER [fki_Dockets_CaseFileId_CaseFiles_Id] BEFORE Insert ON [Dockets] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table Dockets violates foreign key constraint FK__Dockets__CaseFil__3F466844') WHERE NOT EXISTS (SELECT * FROM CaseFiles WHERE  Id = NEW.CaseFileId); END;
+CREATE TRIGGER [fku_Dockets_CaseFileId_CaseFiles_Id] BEFORE Update ON [Dockets] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table Dockets violates foreign key constraint FK__Dockets__CaseFil__3F466844') WHERE NOT EXISTS (SELECT * FROM CaseFiles WHERE  Id = NEW.CaseFileId); END;
+CREATE TRIGGER [fki_aspnet_Users_ApplicationId_aspnet_Applications_ApplicationId] BEFORE Insert ON [aspnet_Users] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table aspnet_Users violates foreign key constraint FK__aspnet_Us__Appli__5070F446') WHERE NOT EXISTS (SELECT * FROM aspnet_Applications WHERE  ApplicationId = NEW.ApplicationId); END;
+CREATE TRIGGER [fku_aspnet_Users_ApplicationId_aspnet_Applications_ApplicationId] BEFORE Update ON [aspnet_Users] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table aspnet_Users violates foreign key constraint FK__aspnet_Us__Appli__5070F446') WHERE NOT EXISTS (SELECT * FROM aspnet_Applications WHERE  ApplicationId = NEW.ApplicationId); END;
+CREATE TRIGGER [fki_aspnet_Profile_UserId_aspnet_Users_UserId] BEFORE Insert ON [aspnet_Profile] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table aspnet_Profile violates foreign key constraint FK__aspnet_Pr__UserI__75A278F5') WHERE NOT EXISTS (SELECT * FROM aspnet_Users WHERE  UserId = NEW.UserId); END;
+CREATE TRIGGER [fku_aspnet_Profile_UserId_aspnet_Users_UserId] BEFORE Update ON [aspnet_Profile] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table aspnet_Profile violates foreign key constraint FK__aspnet_Pr__UserI__75A278F5') WHERE NOT EXISTS (SELECT * FROM aspnet_Users WHERE  UserId = NEW.UserId); END;
+CREATE TRIGGER [fki_aspnet_Roles_ApplicationId_aspnet_Applications_ApplicationId] BEFORE Insert ON [aspnet_Roles] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table aspnet_Roles violates foreign key constraint FK__aspnet_Ro__Appli__7F2BE32F') WHERE NOT EXISTS (SELECT * FROM aspnet_Applications WHERE  ApplicationId = NEW.ApplicationId); END;
+CREATE TRIGGER [fku_aspnet_Roles_ApplicationId_aspnet_Applications_ApplicationId] BEFORE Update ON [aspnet_Roles] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table aspnet_Roles violates foreign key constraint FK__aspnet_Ro__Appli__7F2BE32F') WHERE NOT EXISTS (SELECT * FROM aspnet_Applications WHERE  ApplicationId = NEW.ApplicationId); END;
+CREATE TRIGGER [fki_aspnet_UsersInRoles_RoleId_aspnet_Roles_RoleId] BEFORE Insert ON [aspnet_UsersInRoles] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table aspnet_UsersInRoles violates foreign key constraint FK__aspnet_Us__RoleI__03F0984C') WHERE NOT EXISTS (SELECT * FROM aspnet_Roles WHERE  RoleId = NEW.RoleId); END;
+CREATE TRIGGER [fku_aspnet_UsersInRoles_RoleId_aspnet_Roles_RoleId] BEFORE Update ON [aspnet_UsersInRoles] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table aspnet_UsersInRoles violates foreign key constraint FK__aspnet_Us__RoleI__03F0984C') WHERE NOT EXISTS (SELECT * FROM aspnet_Roles WHERE  RoleId = NEW.RoleId); END;
+CREATE TRIGGER [fki_aspnet_UsersInRoles_UserId_aspnet_Users_UserId] BEFORE Insert ON [aspnet_UsersInRoles] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table aspnet_UsersInRoles violates foreign key constraint FK__aspnet_Us__UserI__02FC7413') WHERE NOT EXISTS (SELECT * FROM aspnet_Users WHERE  UserId = NEW.UserId); END;
+CREATE TRIGGER [fku_aspnet_UsersInRoles_UserId_aspnet_Users_UserId] BEFORE Update ON [aspnet_UsersInRoles] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table aspnet_UsersInRoles violates foreign key constraint FK__aspnet_Us__UserI__02FC7413') WHERE NOT EXISTS (SELECT * FROM aspnet_Users WHERE  UserId = NEW.UserId); END;
+CREATE TRIGGER [fki_aspnet_Paths_ApplicationId_aspnet_Applications_ApplicationId] BEFORE Insert ON [aspnet_Paths] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table aspnet_Paths violates foreign key constraint FK__aspnet_Pa__Appli__123EB7A3') WHERE NOT EXISTS (SELECT * FROM aspnet_Applications WHERE  ApplicationId = NEW.ApplicationId); END;
+CREATE TRIGGER [fku_aspnet_Paths_ApplicationId_aspnet_Applications_ApplicationId] BEFORE Update ON [aspnet_Paths] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table aspnet_Paths violates foreign key constraint FK__aspnet_Pa__Appli__123EB7A3') WHERE NOT EXISTS (SELECT * FROM aspnet_Applications WHERE  ApplicationId = NEW.ApplicationId); END;
+CREATE TRIGGER [fki_aspnet_PersonalizationPerUser_PathId_aspnet_Paths_PathId] BEFORE Insert ON [aspnet_PersonalizationPerUser] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table aspnet_PersonalizationPerUser violates foreign key constraint FK__aspnet_Pe__PathI__1BC821DD') WHERE NEW.PathId IS NOT NULL AND NOT EXISTS (SELECT * FROM aspnet_Paths WHERE  PathId = NEW.PathId); END;
+CREATE TRIGGER [fku_aspnet_PersonalizationPerUser_PathId_aspnet_Paths_PathId] BEFORE Update ON [aspnet_PersonalizationPerUser] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table aspnet_PersonalizationPerUser violates foreign key constraint FK__aspnet_Pe__PathI__1BC821DD') WHERE NEW.PathId IS NOT NULL AND NOT EXISTS (SELECT * FROM aspnet_Paths WHERE  PathId = NEW.PathId); END;
+CREATE TRIGGER [fki_aspnet_PersonalizationPerUser_UserId_aspnet_Users_UserId] BEFORE Insert ON [aspnet_PersonalizationPerUser] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table aspnet_PersonalizationPerUser violates foreign key constraint FK__aspnet_Pe__UserI__1CBC4616') WHERE NEW.UserId IS NOT NULL AND NOT EXISTS (SELECT * FROM aspnet_Users WHERE  UserId = NEW.UserId); END;
+CREATE TRIGGER [fku_aspnet_PersonalizationPerUser_UserId_aspnet_Users_UserId] BEFORE Update ON [aspnet_PersonalizationPerUser] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table aspnet_PersonalizationPerUser violates foreign key constraint FK__aspnet_Pe__UserI__1CBC4616') WHERE NEW.UserId IS NOT NULL AND NOT EXISTS (SELECT * FROM aspnet_Users WHERE  UserId = NEW.UserId); END;
+CREATE TRIGGER [fki_aspnet_PersonalizationAllUsers_PathId_aspnet_Paths_PathId] BEFORE Insert ON [aspnet_PersonalizationAllUsers] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table aspnet_PersonalizationAllUsers violates foreign key constraint FK__aspnet_Pe__PathI__17F790F9') WHERE NOT EXISTS (SELECT * FROM aspnet_Paths WHERE  PathId = NEW.PathId); END;
+CREATE TRIGGER [fku_aspnet_PersonalizationAllUsers_PathId_aspnet_Paths_PathId] BEFORE Update ON [aspnet_PersonalizationAllUsers] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table aspnet_PersonalizationAllUsers violates foreign key constraint FK__aspnet_Pe__PathI__17F790F9') WHERE NOT EXISTS (SELECT * FROM aspnet_Paths WHERE  PathId = NEW.PathId); END;
+CREATE TRIGGER [fki_aspnet_Membership_ApplicationId_aspnet_Applications_ApplicationId] BEFORE Insert ON [aspnet_Membership] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table aspnet_Membership violates foreign key constraint FK__aspnet_Me__Appli__60A75C0F') WHERE NOT EXISTS (SELECT * FROM aspnet_Applications WHERE  ApplicationId = NEW.ApplicationId); END;
+CREATE TRIGGER [fku_aspnet_Membership_ApplicationId_aspnet_Applications_ApplicationId] BEFORE Update ON [aspnet_Membership] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table aspnet_Membership violates foreign key constraint FK__aspnet_Me__Appli__60A75C0F') WHERE NOT EXISTS (SELECT * FROM aspnet_Applications WHERE  ApplicationId = NEW.ApplicationId); END;
+CREATE TRIGGER [fki_aspnet_Membership_UserId_aspnet_Users_UserId] BEFORE Insert ON [aspnet_Membership] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Insert on table aspnet_Membership violates foreign key constraint FK__aspnet_Me__UserI__619B8048') WHERE NOT EXISTS (SELECT * FROM aspnet_Users WHERE  UserId = NEW.UserId); END;
+CREATE TRIGGER [fku_aspnet_Membership_UserId_aspnet_Users_UserId] BEFORE Update ON [aspnet_Membership] FOR EACH ROW BEGIN SELECT RAISE(ROLLBACK, 'Update on table aspnet_Membership violates foreign key constraint FK__aspnet_Me__UserI__619B8048') WHERE NOT EXISTS (SELECT * FROM aspnet_Users WHERE  UserId = NEW.UserId); END;
+COMMIT;
+
